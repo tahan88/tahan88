@@ -1,36 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Taha - Frontend Developer</title>
-  <desc id="desc">Dark graphite banner with purple and cyan accents.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#11101d"/>
-      <stop offset="55%" stop-color="#21183b"/>
-      <stop offset="100%" stop-color="#101c2b"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#a78bfa"/>
-      <stop offset="100%" stop-color="#22d3ee"/>
-    </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#b9a7ff" stroke-opacity=".08" stroke-width="1"/>
-    </pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="16"/></filter>
-  </defs>
-  <rect width="1200" height="340" rx="26" fill="url(#bg)"/>
-  <rect width="1200" height="340" rx="26" fill="url(#grid)"/>
-  <circle cx="1010" cy="70" r="115" fill="#8b5cf6" opacity=".22" filter="url(#glow)"/>
-  <circle cx="1080" cy="270" r="100" fill="#22d3ee" opacity=".16" filter="url(#glow)"/>
-  <path d="M820 0L1200 0 1200 340 1020 340Z" fill="#ffffff" opacity=".025"/>
-  <path d="M70 264H1130" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" opacity=".9"/>
-  <text x="78" y="145" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="3">TAHA</text>
-  <text x="82" y="205" fill="#c4b5fd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="5">FRONTEND DEVELOPER</text>
-  <text x="84" y="240" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="1.2">Building thoughtful experiences for the web.</text>
-  <g transform="translate(930 112)" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M-65 -42L-112 0 -65 42"/>
-    <path d="M65 -42L112 0 65 42"/>
-    <path d="M25 -66L-25 66"/>
-  </g>
-  <circle cx="1115" cy="58" r="5" fill="#22d3ee"/>
-  <circle cx="1085" cy="82" r="3" fill="#a78bfa"/>
-  <circle cx="1140" cy="105" r="3" fill="#22d3ee"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Taha — Frontend Developer</title><desc id="desc">Dark graphite developer banner with purple and cyan gradients, abstract code symbols, and the name Taha.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0b14"/><stop offset=".55" stop-color="#17132a"/><stop offset="1" stop-color="#081b28"/></linearGradient><linearGradient id="accent"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><radialGradient id="glow"><stop stop-color="#8b5cf6" stop-opacity=".34"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#a78bfa" stroke-opacity=".09"/></pattern></defs>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/><rect width="1200" height="360" rx="28" fill="url(#grid)"/><circle cx="980" cy="85" r="290" fill="url(#glow)"/><circle cx="1100" cy="320" r="210" fill="#22d3ee" opacity=".055"/>
+<path d="M0 300C230 230 340 390 590 290S990 190 1200 260M0 320C240 250 380 405 650 305S1000 220 1200 285" fill="none" stroke="url(#accent)" stroke-opacity=".2" stroke-width="2"/>
+<g fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M880 125l-42 38 42 38M1010 125l42 38-42 38M970 108l-40 110"/></g>
+<g fill="#c4b5fd" opacity=".7"><circle cx="1120" cy="75" r="4"/><circle cx="1080" cy="105" r="2"/><circle cx="1150" cy="145" r="3"/><circle cx="820" cy="255" r="3"/></g>
+<text x="88" y="92" fill="#a5f3fc" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="5">DEVELOPER PORTFOLIO</text><text x="82" y="190" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="88" font-weight="800" letter-spacing="-3">TAHA</text><rect x="88" y="218" width="86" height="5" rx="2.5" fill="url(#accent)"/><text x="88" y="270" fill="#d8d4e8" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="600">Frontend Developer</text><text x="88" y="310" fill="#a7a3b8" font-family="Arial,Helvetica,sans-serif" font-size="17">Designing and building thoughtful web experiences.</text><text x="1110" y="320" text-anchor="end" fill="#8b83a8" font-family="monospace" font-size="14">HTML • CSS • JS</text></svg>
