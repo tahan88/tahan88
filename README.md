@@ -1,92 +1,97 @@
-# 👋 Hey, I'm Taha!
+<div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=9B7BFF&center=true&vCenter=true&width=650&lines=Frontend+Developer;Creative+Web+Developer;Always+Learning+%26+Building)
+<img src="assets/profile-banner.svg" alt="Taha - Frontend Developer" width="100%" />
 
-**Building modern, responsive, and user-friendly web experiences.**
+<br/>
 
----
+<a href="https://github.com/tahan88">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=A78BFA&center=true&vCenter=true&width=620&lines=Frontend+Developer;Creative+Web+Developer;Always+Learning+%26+Building" alt="Typing animation" />
+</a>
 
-## 🚀 About Me
+<p><strong>Building modern, responsive, and user-friendly web experiences.</strong></p>
 
-I'm a Frontend Developer passionate about building modern, responsive, and user-friendly web experiences.
-
-- 💻 Interested in Frontend Development and Web Technologies.
-- 🎨 Enjoy creating clean and attractive user interfaces.
-- 🌱 Currently learning React, Next.js, TypeScript, and Tailwind CSS.
-- 🛠️ Experienced in building personal projects and collaborating on web applications.
-- ⚡ Always exploring new technologies and improving my skills.
+</div>
 
 ---
 
-## 🧰 Tech Stack
+## 👨‍💻 About Me
 
-**Technologies & Tools**
+I'm a **Frontend Developer** passionate about turning ideas into clean, accessible, and engaging web experiences.
 
-![HTML5](https://skillicons.dev/icons?i=html)
-![CSS3](https://skillicons.dev/icons?i=css)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![Python](https://skillicons.dev/icons?i=python)
-![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![Figma](https://skillicons.dev/icons?i=figma)
-
-**Currently Learning**
-
-![React](https://skillicons.dev/icons?i=react)
-![Next.js](https://skillicons.dev/icons?i=nextjs)
-![Tailwind CSS](https://skillicons.dev/icons?i=tailwind)
-![TypeScript](https://skillicons.dev/icons?i=ts)
+- 💻 Focused on frontend development and modern web technologies.
+- 🎨 I enjoy creating thoughtful interfaces and smooth user experiences.
+- 🌱 Currently learning **React, Next.js, TypeScript, and Tailwind CSS**.
+- 🤝 Experienced in personal projects and collaborative development.
+- ⚡ Always learning, experimenting, and improving.
 
 ---
 
-## 🌐 Featured Projects
+## 🛠️ Technologies & Tools
 
-### 1. Javidan
-Design & Full Development
+<div align="center">
 
-[🔗 Visit Website](https://javidan.cloudyhost.org/)
+**What I use**
 
-### 2. Bearissimo
-Design & Full Development
+<img src="https://skillicons.dev/icons?i=html,css,js,python,bootstrap,git,github,figma&theme=dark" alt="HTML, CSS, JavaScript, Python, Bootstrap, Git, GitHub and Figma" />
 
-[🔗 Visit Website](https://bearissimo.vercel.app/)
+<br/><br/>
 
-### 3. Glow Shop
-Design & Full Development
+**Currently learning**
 
-[🔗 Visit Website](https://cosmetics-glow-shop.vercel.app/)
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,ts&theme=dark" alt="React, Next.js, Tailwind CSS and TypeScript" />
 
-### 4. Parsisho
-Team Collaboration
+</div>
 
-[🔗 Visit Website](https://parsisho.com/)
+---
+
+## 🚀 Featured Projects
+
+| Project | My Role | Website |
+|:--|:--|:--:|
+| **Javidan** | Design & Full Development | [Visit ↗](https://javidan.cloudyhost.org/) |
+| **Bearissimo** | Design & Full Development | [Visit ↗](https://bearissimo.vercel.app/) |
+| **Glow Shop** | Design & Full Development | [Visit ↗](https://cosmetics-glow-shop.vercel.app/) |
+| **Parsisho** | Team Collaboration | [Visit ↗](https://parsisho.com/) |
 
 ---
 
 ## 📊 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tahan88&layout=compact&theme=tokyonight&hide_border=true&bg_color=11101D&title_color=9B7BFF&text_color=FFFFFF)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tahan88&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Most used languages" />
+</div>
 
 ---
 
 ## 🏆 GitHub Trophies
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=tahan88&theme=discord&no-frame=true&no-bg=true&margin-w=8)
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=tahan88&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" />
+</div>
 
 ---
 
-## 📈 Contribution Graph
+## 📈 Contribution Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=tahan88&bg_color=11101D&color=9B7BFF&line=22D3EE&point=FFFFFF&area=true&hide_border=true)
-
----
-
-## 📫 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tahan88)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tahanzadehtaha@gmail.com)
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tahan88&bg_color=0d1117&color=a78bfa&line=22d3ee&point=ffffff&area=true&hide_border=true" alt="Contribution graph" width="100%" />
+</div>
 
 ---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/tahan88">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="mailto:tahanzadehtaha@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<br/><br/>
 
 *✨ Learning, building, and improving every day.*
+
+</div>
