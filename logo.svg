@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 96" role="img" aria-label="Taha logo">
+  <defs>
+    <radialGradient id="orb" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#F2D291"/>
+      <stop offset="0.55" stop-color="#D4A24C"/>
+      <stop offset="1" stop-color="#8A6520"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Orbit ring (behind) -->
+  <ellipse cx="46" cy="48" rx="40" ry="13" transform="rotate(-22 46 48)"
+           fill="none" stroke="#4FB3A9" stroke-width="2.2"/>
+
+  <!-- Sphere -->
+  <circle cx="46" cy="48" r="24" fill="url(#orb)"/>
+
+  <!-- Gloss -->
+  <ellipse cx="38" cy="39" rx="11" ry="7" transform="rotate(-30 38 39)"
+           fill="#FFFFFF" opacity="0.35"/>
+
+  <!-- Satellite dot -->
+  <circle cx="12.8" cy="66.2" r="3.4" fill="#4FB3A9"/>
+
+  <!-- Wordmark -->
+  <text x="118" y="60" font-family="'Space Mono', 'Courier New', monospace"
+        font-weight="700" font-size="44" letter-spacing="3" fill="#F2EBDC">TAHA</text>
+  <circle cx="248" cy="61" r="6.5" fill="#D4A24C"/>
+</svg>
