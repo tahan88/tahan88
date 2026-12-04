@@ -1,12 +1,8 @@
 # 👋 Hey, I'm Taha!
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=9B7BFF&center=true&vCenter=true&width=650&lines=Frontend+Developer;Creative+Web+Developer;Always+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=28\&pause=1000\&color=9B7BFF\&center=true\&vCenter=true\&width=650\&lines=Frontend+Developer;Creative+Web+Developer;Always+Learning+%26+Building)" alt="Typing SVG" />
-\</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=9B7BFF&center=true&vCenter=true&width=650&lines=Frontend+Developer;Creative+Web+Developer;Always+Learning+%26+Building)
 
-\<p align="center">
-&#x20; \<b>Building modern, responsive, and user-friendly web experiences.\</b>
-\</p>
+**Building modern, responsive, and user-friendly web experiences.**
 
 ---
 
@@ -26,64 +22,71 @@ I'm a Frontend Developer passionate about building modern, responsive, and user-
 
 **Technologies & Tools**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,python,bootstrap,git,github,figma](https://skillicons.dev/icons?i=html,css,js,python,bootstrap,git,github,figma)" />
-\</p>
+![HTML5](https://skillicons.dev/icons?i=html)
+![CSS3](https://skillicons.dev/icons?i=css)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![Python](https://skillicons.dev/icons?i=python)
+![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![Figma](https://skillicons.dev/icons?i=figma)
 
 **Currently Learning**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,ts](https://skillicons.dev/icons?i=react,nextjs,tailwind,ts)" />
-\</p>
+![React](https://skillicons.dev/icons?i=react)
+![Next.js](https://skillicons.dev/icons?i=nextjs)
+![Tailwind CSS](https://skillicons.dev/icons?i=tailwind)
+![TypeScript](https://skillicons.dev/icons?i=ts)
 
 ---
 
 ## 🌐 Featured Projects
 
-| Project        | Role                      | Website                                            |
-| :------------- | :------------------------ | :------------------------------------------------- |
-| **Javidan**    | Design & Full Development | [Visit ↗](https://javidan.cloudyhost.org/)         |
-| **Bearissimo** | Design & Full Development | [Visit ↗](https://bearissimo.vercel.app/)          |
-| **Glow Shop**  | Design & Full Development | [Visit ↗](https://cosmetics-glow-shop.vercel.app/) |
-| **Parsisho**   | Team Collaboration        | [Visit ↗](https://parsisho.com/)                   |
+### 1. Javidan
+Design & Full Development
+
+[🔗 Visit Website](https://javidan.cloudyhost.org/)
+
+### 2. Bearissimo
+Design & Full Development
+
+[🔗 Visit Website](https://bearissimo.vercel.app/)
+
+### 3. Glow Shop
+Design & Full Development
+
+[🔗 Visit Website](https://cosmetics-glow-shop.vercel.app/)
+
+### 4. Parsisho
+Team Collaboration
+
+[🔗 Visit Website](https://parsisho.com/)
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 Most Used Languages
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tahan88&layout=compact&theme=tokyonight&hide_border=true&bg_color=11101D&title_color=9B7BFF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=tahan88\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=11101D\&title_color=9B7BFF\&text_color=FFFFFF)" height="180" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tahan88&layout=compact&theme=tokyonight&hide_border=true&bg_color=11101D&title_color=9B7BFF&text_color=FFFFFF)
 
 ---
 
 ## 🏆 GitHub Trophies
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=tahan88&theme=discord&no-frame=true&no-bg=true&margin-w=8](https://github-profile-trophy.vercel.app/?username=tahan88\&theme=discord\&no-frame=true\&no-bg=true\&margin-w=8)" />
-\</p>
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=tahan88&theme=discord&no-frame=true&no-bg=true&margin-w=8)
 
 ---
 
 ## 📈 Contribution Graph
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=tahan88&bg_color=11101D&color=9B7BFF&line=22D3EE&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=tahan88\&bg_color=11101D\&color=9B7BFF\&line=22D3EE\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" /> \</p>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=tahan88&bg_color=11101D&color=9B7BFF&line=22D3EE&point=FFFFFF&area=true&hide_border=true)
 
 ---
 
 ## 📫 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/tahan88](https://github.com/tahan88)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:tahanzadehtaha\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tahan88)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tahanzadehtaha@gmail.com)
 
 ---
 
-\<p align="center">
-&#x20; \<i>✨ Learning, building, and improving every day.\</i>
-\</p>
+*✨ Learning, building, and improving every day.*
